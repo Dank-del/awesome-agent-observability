@@ -204,6 +204,7 @@ Tools that check whether an Agent Skill is loaded when it should be and whether 
 - [Traceloop Hub](https://github.com/traceloop/hub) - Small Rust LLM gateway from the OpenLLMetry authors, with OTel emission built in.
 - [Kong](https://github.com/Kong/kong) - API gateway whose AI plugins add LLM routing, token metrics, and request logging to an existing gateway deployment.
 - [Recued](https://github.com/recued/recued) - Self-hosted MCP gateway between AI agents and the owner's mail, calendar, files and CRM that checks each tool call against a per-agent contract and holds writes for the owner's approval by default, and documents no OpenTelemetry export; AGPL-3.0.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted gateway that records request logs with cost and timing, and applies hard or soft budgets, SSO, roles, and audit logs, while apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key.
 
 ## MCP server testing
 
